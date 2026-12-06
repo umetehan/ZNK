@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ZNK ile Dünyayı Geziyorum</title>
+<meta name="description" content="Dönen dünya küresinden ülke seç, şehirlerini ve gezilecek yerlerini keşfet. Ücretsiz ve çevrimdışı.">
+<meta name="theme-color" content="#0b1730">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ZNK Gezi">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- KÜRE / GİRİŞ -->
+<main id="home" class="screen">
+  <header class="home-head">
+    <h1 class="brand"><span class="brand-znk">ZNK</span> ile Dünyayı Geziyorum</h1>
+    <p class="tagline">Küreyi çevir, bir ülkeye dokun.</p>
+    <div class="search">
+      <input id="search" type="search" placeholder="🔎 Ülke ara…" autocomplete="off" enterkeyhint="search" aria-label="Ülke ara">
+      <ul id="results" class="results" hidden></ul>
+    </div>
+  </header>
+
+  <div id="globeWrap" class="globe-wrap">
+    <canvas id="globe" aria-label="Dönen dünya küresi"></canvas>
+    <div id="globeMsg" class="globe-msg" hidden></div>
+  </div>
+
+  <div class="home-actions">
+    <a class="btn-ghost" href="#/liste">🗺️ Tüm Ülkeler</a>
+    <button id="installBtn" class="btn-ghost" hidden>📲 Ana Ekrana Ekle</button>
+  </div>
+  <footer class="credit">Created by Ufuk Metehan Kurucu 2026</footer>
+</main>
+
+<!-- DİĞER SAYFALAR -->
+<div id="page" class="screen page" hidden></div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="js/d3-array.min.js"></script>
+<script src="js/d3-geo.min.js"></script>
+<script src="data/ulkeler.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
